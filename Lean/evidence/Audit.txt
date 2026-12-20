@@ -1,0 +1,817 @@
+Auditing Dynamics.JRotationDefs
+Auditing Dynamics.JRotation
+Auditing Dynamics.JRotationBM
+Auditing Dynamics.JRotationSlot
+Auditing Dynamics.JRotationEigen
+Auditing Dynamics.JRotationPure
+Auditing Dynamics.JRotationTorus
+Auditing Dynamics.JRotationEquiv
+Auditing Dynamics.JKernel
+Auditing Dynamics.JDouble
+Auditing Dynamics.JAffineCoeff
+Auditing Dynamics.JASpan
+Auditing Dynamics.JCompact
+Auditing Dynamics.JEquidist
+Auditing Dynamics.JHaar
+Auditing Dynamics.JEvents
+Auditing Dynamics.JSpectrum
+Auditing Dynamics.JJoinCube
+Auditing Dynamics.JJoinTransport
+Auditing Dynamics.JJoinBlock
+Auditing Dynamics.JJoinChoice
+Auditing Dynamics.JJoinFinal
+Auditing Dynamics.JFlagship
+Auditing Dynamics.Joint
+Auditing Dynamics.JointModules
+Auditing Dynamics.JointLattice
+Auditing Dynamics.JSepSmall
+Auditing Dynamics.JBoxes
+Auditing Dynamics.JTorusBox
+Auditing Dynamics.JTorusBoxGrid
+Auditing Dynamics.JSepCompletion
+Auditing Dynamics.JSepImage
+Auditing Dynamics.JSepCosets
+Auditing Dynamics.JSepBlocks
+Auditing Dynamics.JSepRefine
+Auditing Dynamics.JSepUnion
+Auditing Dynamics.JSepBridge
+Auditing Dynamics.JSepSingle
+Auditing Dynamics.JWeighted
+Auditing Dynamics.JWeightLimit
+Auditing Dynamics.JLabels
+Auditing Dynamics.JAUniform
+Auditing Dynamics.JAffine
+Auditing Dynamics.JALimit
+Auditing Dynamics.JAInvariant
+Auditing Dynamics.JSepCenterless
+Auditing Dynamics.PlaneLaw
+Auditing Dynamics.PlaneRect
+Auditing Dynamics.AdvanceSquareRegression
+Auditing Dynamics.AdvanceExactGrouped
+Auditing Dynamics.PlaneUnitary
+Auditing Dynamics.Additional
+Auditing Dynamics.AdvanceExtensionLaw
+Auditing Dynamics.AdvanceMarkedLaw
+Auditing Dynamics.JSpecBase
+Auditing Dynamics.JSpecCenter
+Auditing Dynamics.JoinGraph
+Auditing Dynamics.JoinDoubled
+Auditing Dynamics.JoinMinimal
+Auditing Dynamics.JoinCenter
+Auditing Dynamics.JSpecCompact
+Auditing Dynamics.JoinMeasure
+Auditing Dynamics.AdvanceMarkedCompact
+Auditing Dynamics.AdvanceMarkedProfiles
+Auditing Dynamics.AdvanceSquareSelection
+Auditing Dynamics.JoinEnergy
+Auditing Dynamics.JoinTower
+Auditing Dynamics.JoinSaturate
+Auditing Dynamics.JoinDensity
+Auditing Dynamics.JoinConditional
+Auditing Dynamics.JoinReal
+Auditing Dynamics.JoinPromote
+Auditing Dynamics.AdvanceExtensionTransfer
+Auditing Dynamics.AdvanceExtensionRoll
+Auditing Dynamics.AdvanceAdditional
+Auditing Dynamics.JTorusBoxCenters
+Auditing Dynamics.JTorusBoxTimes
+Auditing Dynamics.JTorusBoxMetric
+Auditing Dynamics.JRoundBase
+Auditing Dynamics.JRoundDense
+Auditing Dynamics.JRoundMetric
+Auditing Dynamics.JRoundNear
+Auditing Dynamics.JSpecSquare
+Auditing Dynamics.JSpecHaar
+Auditing Dynamics.JSpecFejer
+Auditing Dynamics.JSpecLimit
+Auditing Dynamics.JSpecEmbed
+Auditing Dynamics.JSpecMean
+Auditing Dynamics.JSpecAtom
+Auditing Dynamics.JSpecPos
+Auditing Dynamics.JSpecPair
+Auditing Dynamics.JNarrow
+Auditing Dynamics.JoinShift
+Auditing Dynamics.JoinLaw
+Auditing Dynamics.JoinProduct
+Auditing Dynamics.JoinPure
+Auditing Dynamics.JoinKron
+Auditing Dynamics.JoinWitness
+Auditing Dynamics.JoinPlanes
+Auditing Dynamics.JoinCore
+Auditing Dynamics.AdvanceMarkedGraph
+Auditing Dynamics.JoinMarked
+Auditing Dynamics.AdvanceMarked
+Auditing Dynamics.AdvanceMarkedTensor
+Auditing Dynamics.AdvanceMarkedReturn
+Auditing Dynamics.AdvanceMarkedLift
+Auditing Dynamics.JJoinDisplace
+Auditing Dynamics.AdvanceLabels
+Auditing Dynamics.AdvanceLabelsSections
+Auditing Dynamics.AdvanceLabelsWitness
+Auditing Dynamics.JJoinReturn
+Auditing Dynamics.AdvanceLabelsReturns
+Auditing Dynamics.JJoinSquare
+Auditing Dynamics.AdvanceLabelsMarked
+Auditing Dynamics.AdvanceLabelsState
+Auditing Dynamics.AdvanceLabelsGrid
+Auditing Dynamics.AdvanceLabelsEvent
+Auditing Dynamics.AdvanceLabelsSample
+Auditing Dynamics.AdvanceLabelsPacking
+Auditing Dynamics.AdvanceLabelsMotion
+Auditing Dynamics.AdvanceLabelsFree
+Auditing Dynamics.AdvanceLabelsLocal
+Auditing Dynamics.AdvanceLabelsCover
+Auditing Dynamics.AdvanceMarkedProjection
+Auditing Dynamics.AdvanceDiagonal
+Auditing Dynamics.AdvanceDifference
+Auditing Dynamics.AdvanceDispersion
+Auditing Dynamics.JSpecTilt
+Auditing Dynamics.JOneBase
+Auditing Dynamics.JOneBound
+Auditing Dynamics.JOneGood
+Auditing Dynamics.JOneCenter
+Auditing Dynamics.JOneEigen
+Auditing Dynamics.JOneSecond
+Auditing Dynamics.JOne
+Auditing Dynamics.AdvanceOrthogonal
+Auditing Dynamics.AdvanceDescent
+Auditing Dynamics.AdvanceObstruction
+Auditing Dynamics.AdvanceBridge
+Auditing Dynamics.AdvanceExactRelative
+Auditing Dynamics.AdvanceExactMeasurable
+Auditing Dynamics.AdvanceExactSquare
+Auditing Dynamics.AdvanceExactCorner
+Auditing Dynamics.AdvanceExtensionOrdered
+Auditing Dynamics.AdvanceExtensionTagged
+Auditing Dynamics.AdvanceExtensionInitial
+Auditing Dynamics.AdvanceExtensionProduct
+Auditing Dynamics.AdvanceExtensionFaces
+Auditing Dynamics.AdvanceExtensionBlocks
+Auditing Dynamics.AdvanceExtensionTime
+Auditing Dynamics.AdvanceProjection
+Auditing Dynamics.AdvanceFullWeights
+Auditing Dynamics.AdvanceMarkedProjected
+Auditing Dynamics.AdvanceFlagship
+Auditing Dynamics.AdvanceLabelsTarget
+Auditing Dynamics.AdvanceLabelsRecurrence
+Auditing Dynamics.AdvanceLabelsWiener
+Auditing Dynamics.AdvanceLabelsBohr
+Auditing Dynamics.AdvanceLabelsArithmetic
+Auditing Dynamics.JJoinLift
+Auditing Dynamics.SevenOp
+Auditing Dynamics.SevenOpCommon
+Auditing Dynamics.SixthIsolate
+Auditing Dynamics.SixthIsolateTransport
+Auditing Dynamics.SixthIsolateRows
+Auditing Dynamics.SixthIsolateDensity
+Auditing Dynamics.SixthIsolateMeasurable
+Auditing Dynamics.SixthIsolateEnd
+Auditing Dynamics.SevenOpKernel
+Auditing Dynamics.SevenOpSquare
+Auditing Dynamics.SevenOpAverage
+Auditing Dynamics.SevenOpUnitary
+Auditing Dynamics.SevenOpLaw
+Auditing Dynamics.SevenOpAction
+Auditing Dynamics.NextStationaryStrong
+Auditing Dynamics.SevenOpFamily
+Auditing Dynamics.SevenOpNames
+Auditing Dynamics.SevenLiftCount
+Auditing Dynamics.SevenLiftCountBound
+Auditing Dynamics.NextStationary
+Auditing Dynamics.NextProjectionKernel
+Auditing Dynamics.NextProjection
+Auditing Dynamics.FourthCondition
+Auditing Dynamics.SevenLiftCountPair
+Auditing Dynamics.SevenLiftCountDraw
+Auditing Dynamics.SevenLiftCountMove
+Auditing Dynamics.SevenLiftCountFamily
+Auditing Dynamics.SevenOpLabels
+Auditing Dynamics.SevenOpCounted
+Auditing Dynamics.SevenOpRow
+Auditing Dynamics.ThirdSymm
+Auditing Dynamics.NextMean
+Auditing Dynamics.ThirdWeakSpan
+Auditing Dynamics.ThirdScalar
+Auditing Dynamics.ThirdBalance
+Auditing Dynamics.NextFactorCommon
+Auditing Dynamics.NextFactorDensity
+Auditing Dynamics.NextFactorCode
+Auditing Dynamics.NextFactor
+Auditing Dynamics.NextFactorMixed
+Auditing Dynamics.ThirdPower
+Auditing Dynamics.ThirdReduction
+Auditing Dynamics.NextTests
+Auditing Dynamics.NextScale
+Auditing Dynamics.NextMeanBound
+Auditing Dynamics.NextPure
+Auditing Dynamics.NextWeak
+Auditing Dynamics.NextEquivalence
+Auditing Dynamics.ThirdCore
+Auditing Dynamics.ThirdRetained
+Auditing Dynamics.ThirdCenter
+Auditing Dynamics.ThirdFocus
+Auditing Dynamics.ThirdFibre
+Auditing Dynamics.FourthLayout
+Auditing Dynamics.FourthCoding
+Auditing Dynamics.FourthCell
+Auditing Dynamics.FourthProper
+Auditing Dynamics.FourthProduct
+Auditing Dynamics.FourthOffsets
+Auditing Dynamics.NextRegression
+Auditing Dynamics.FourthSquare
+Auditing Dynamics.FourthRotation
+Auditing Dynamics.FourthBase
+Auditing Dynamics.FourthLines
+Auditing Dynamics.FourthPhase
+Auditing Dynamics.FourthRelation
+Auditing Dynamics.FourthChart
+Auditing Dynamics.FourthDense
+Auditing Dynamics.FourthDecode
+Auditing Dynamics.FourthSelect
+Auditing Dynamics.FourthEnumerate
+Auditing Dynamics.FourthPrune
+Auditing Dynamics.FourthLocal
+Auditing Dynamics.FourthDetect
+Auditing Dynamics.FourthDictionary
+Auditing Dynamics.FifthTransport
+Auditing Dynamics.FifthTransportProfile
+Auditing Dynamics.FifthTransportOccurrence
+Auditing Dynamics.SevenSyncDomain
+Auditing Dynamics.SevenSyncCompare
+Auditing Dynamics.SevenLiftPartner
+Auditing Dynamics.FifthSquare
+Auditing Dynamics.FifthSquareLaw
+Auditing Dynamics.FifthSquareEdges
+Auditing Dynamics.FifthSaturation
+Auditing Dynamics.FifthSaturationRoll
+Auditing Dynamics.FifthSquareBlock
+Auditing Dynamics.FifthSquareColumns
+Auditing Dynamics.FifthSquareOrdered
+Auditing Dynamics.FifthSquarePairs
+Auditing Dynamics.FifthSquareGeometry
+Auditing Dynamics.FifthSquareEnd
+Auditing Dynamics.FifthSquareCanonical
+Auditing Dynamics.FifthMaximalCells
+Auditing Dynamics.NextDistalDecay
+Auditing Dynamics.NextDistalModule
+Auditing Dynamics.NextDistalStep
+Auditing Dynamics.FifthMaximal
+Auditing Dynamics.FifthMaximalPull
+Auditing Dynamics.FifthMeanArray
+Auditing Dynamics.FifthMeanRetain
+Auditing Dynamics.FifthSaturationAxes
+Auditing Dynamics.FifthOrbit
+Auditing Dynamics.FifthCompact
+Auditing Dynamics.FifthObservable
+Auditing Dynamics.FifthMean
+Auditing Dynamics.FifthKernel
+Auditing Dynamics.FifthMeanSquare
+Auditing Dynamics.FifthConvolution
+Auditing Dynamics.FifthDichotomy
+Auditing Dynamics.FifthMaximalMenu
+Auditing Dynamics.FifthMaximalJoin
+Auditing Dynamics.FifthDistal
+Auditing Dynamics.FifthMeanInitial
+Auditing Dynamics.FifthSaturationGround
+Auditing Dynamics.FifthSaturationEnd
+Auditing Dynamics.FifthKernelDecay
+Auditing Dynamics.FifthKernelPoint
+Auditing Dynamics.FifthKernelMarked
+Auditing Dynamics.FifthKernelProducts
+Auditing Dynamics.FifthKernelDistal
+Auditing Dynamics.FifthKernelFactor
+Auditing Dynamics.FifthMeanPrefix
+Auditing Dynamics.FifthKernelState
+Auditing Dynamics.FifthSaturationSignal
+Auditing Dynamics.FifthJointCells
+Auditing Dynamics.FifthMeanObserve
+Auditing Dynamics.FifthMeanSuffix
+Auditing Dynamics.FifthMaximalDisjoint
+Auditing Dynamics.FifthTensorDecay
+Auditing Dynamics.FifthMaximalSpectrum
+Auditing Dynamics.FifthTensorSplit
+Auditing Dynamics.FifthMaximalDecay
+Auditing Dynamics.FifthDisjoint
+Auditing Dynamics.FifthPure
+Auditing Dynamics.FifthPureCode
+Auditing Dynamics.FifthGraphDistal
+Auditing Dynamics.FifthMaximalSubtract
+Auditing Dynamics.FifthPureSelect
+Auditing Dynamics.FifthMarked
+Auditing Dynamics.FifthKernelExtension
+Auditing Dynamics.FifthKernelCode
+Auditing Dynamics.FifthSaturationCell
+Auditing Dynamics.FifthColumns
+Auditing Dynamics.FifthBeta
+Auditing Dynamics.FifthColumnKernel
+Auditing Dynamics.FifthColumnLaw
+Auditing Dynamics.FifthTransportExtract
+Auditing Dynamics.FifthFamily
+Auditing Dynamics.FifthObstacles
+Auditing Dynamics.FifthCoded
+Auditing Dynamics.SixthTransport
+Auditing Dynamics.SixthTransportEvents
+Auditing Dynamics.SixthTransportRaw
+Auditing Dynamics.SixthTransportLayouts
+Auditing Dynamics.SixthTransportSupport
+Auditing Dynamics.SixthTransportReturn
+Auditing Dynamics.SixthTransportProfiles
+Auditing Dynamics.SixthTransportMixture
+Auditing Dynamics.SixthTransportLocal
+Auditing Dynamics.SixthTransportProjected
+Auditing Dynamics.SixthTransportReadable
+Auditing Dynamics.SixthTransportMask
+Auditing Dynamics.SixthTransportNames
+Auditing Dynamics.FifthMatching
+Auditing Dynamics.SixthTransportBase
+Auditing Dynamics.SixthTransportAtBase
+Auditing Dynamics.SixthTransportPrune
+Auditing Dynamics.SixthDiagonalCodes
+Auditing Dynamics.SixthDiagonalSpan
+Auditing Dynamics.SixthSignalTest
+Auditing Dynamics.SixthSignalClosure
+Auditing Dynamics.SixthSignalReal
+Auditing Dynamics.SixthUngroupLaw
+Auditing Dynamics.SixthUngroup
+Auditing Dynamics.SixthUngroupFaces
+Auditing Dynamics.SixthUngroupSquare
+Auditing Dynamics.SixthUngroupGeometry
+Auditing Dynamics.SixthUngroupBlocks
+Auditing Dynamics.SixthDiagonalSample
+Auditing Dynamics.SixthDiagonalTransfer
+Auditing Dynamics.SixthDiagonalCross
+Auditing Dynamics.SixthDiagonalBad
+Auditing Dynamics.SixthDiagonalEnd
+Auditing Dynamics.SixthDiagonalBlocks
+Auditing Dynamics.SixthSignalSquare
+Auditing Dynamics.SixthSignalRegression
+Auditing Dynamics.SixthSignalResponse
+Auditing Dynamics.SixthSignalEnd
+Auditing Dynamics.SixthTransportOccurrence
+Auditing Dynamics.SevenSyncPartner
+Auditing Dynamics.SevenSync
+Auditing Dynamics.SixthPolar
+Auditing Dynamics.SixthPolarLands
+Auditing Dynamics.SixthPolarOutside
+Auditing Dynamics.SixthOutside
+Auditing Dynamics.SixthPolarRestricted
+Auditing Dynamics.SixthPolarStationary
+Auditing Dynamics.SixthPolarEnd
+Auditing Dynamics.SixthPolarCross
+Auditing Dynamics.SixthProjection
+Auditing Dynamics.SixthProjectionNull
+Auditing Dynamics.SixthRange
+Auditing Dynamics.SixthUngroupGrid
+Auditing Dynamics.SixthGrid
+Auditing Dynamics.SixthUngroupProjection
+Auditing Dynamics.SixthUngroupSupport
+Auditing Dynamics.SixthUngroupOrders
+Auditing Dynamics.SixthAudit
+Auditing Dynamics.SixthAuditSlices
+Auditing Dynamics.SixthAuditFamily
+Auditing Dynamics.SixthAuditTransfer
+Auditing Dynamics.FifthTransportSquare
+Auditing Dynamics.SixthPartner
+Auditing Dynamics.SixthPartnerWeight
+Auditing Dynamics.SixthPartnerGrid
+Auditing Dynamics.SixthDichotomy
+Auditing Dynamics.SixthDichotomyAppear
+Auditing Dynamics.SixthPolarCoefficients
+Auditing Dynamics.SixthPolarControl
+Auditing Dynamics.SixthPolarFirst
+Auditing Dynamics.SixthAuditSwap
+Auditing Dynamics.SixthAuditDrop
+Auditing Dynamics.SixthPolarTwo
+Auditing Dynamics.SixthPolarBlock
+Auditing Dynamics.SixthAuditReverse
+Auditing Dynamics.SixthReorder
+Auditing Dynamics.SixthAuditFirst
+Auditing Dynamics.SixthPair
+Auditing Dynamics.SixthUngroupDetect
+Auditing Dynamics.SixthDichotomySquare
+Auditing Dynamics.SixthPartnerMatch
+Auditing Dynamics.SixthDichotomyEvent
+Auditing Dynamics.SixthPartnerEvent
+Auditing Dynamics.SixthPartnerCoded
+Auditing Dynamics.SixthPartnerBinary
+Auditing Dynamics.SixthPartnerAll
+Auditing Dynamics.SixthLocalEvent
+Auditing Dynamics.SixthFixedPartner
+Auditing Dynamics.SixthFixedPartnerBinary
+Auditing Dynamics.SixthFixedPartnerActual
+Auditing Dynamics.SixthFixedPartnerVersion
+Auditing Dynamics.PlusPartner
+Auditing Dynamics.SixthDichotomyDraws
+Auditing Dynamics.SixthDichotomyMixed
+Auditing Dynamics.PlusRedraw
+Auditing Dynamics.SixthChart
+Auditing Dynamics.SixthDescend
+Auditing Dynamics.SixthDrawSystem
+Auditing Dynamics.SixthLabel
+Auditing Dynamics.SixthRawList
+Auditing Dynamics.SixthDictionary
+Auditing Dynamics.SixthPresence
+Auditing Dynamics.SixthSignalDraw
+Auditing Dynamics.SixthTransportBaseTransfer
+Auditing Dynamics.SixthLocalNames
+Auditing Dynamics.PlusExtend
+Auditing Dynamics.PlusPositive
+Auditing Dynamics.PlusBinary
+Auditing Dynamics.PlusConditional
+Auditing Dynamics.PlusDecoded
+Auditing Dynamics.PlusActive
+Auditing Dynamics.PlusEvent
+Auditing Dynamics.PlusRead
+Auditing Dynamics.PlusSquare
+Auditing Dynamics.PlusUniform
+Auditing Dynamics.PlusBeta
+Auditing Dynamics.PlusCommonBeta
+Auditing Dynamics.PlusMatched
+Auditing Dynamics.NextParamBasis
+Auditing Dynamics.NextParam
+Auditing Dynamics.NextParamPieces
+Auditing Dynamics.FourthTransport
+Auditing Dynamics.LiftTheoremTest
+Auditing Dynamics.SixthLattice
+Auditing Dynamics.SixthLatticeAnchor
+Auditing Dynamics.SixthLatticeSelection
+Auditing Dynamics.SixthLatticeCoupling
+Auditing Dynamics.SixthLatticeEnd
+Auditing Dynamics.SixthLatticeGeometry
+Auditing Dynamics.SixthLatticeCells
+Auditing Dynamics.SixthLatticeRetain
+Auditing Dynamics.SixthLatticeTarget
+Auditing Dynamics.SixthLatticeGeneral
+Auditing Dynamics.SixthLatticeReturn
+Auditing Dynamics.SixthLatticeIndependent
+Auditing Dynamics.SixthLatticePullback
+Auditing Dynamics.SixthLatticeSingle
+Auditing Dynamics.SixthLatticeMinimal
+Auditing Dynamics.SixthLatticeFailure
+Auditing Dynamics.SixthLatticeEvents
+Auditing Dynamics.SixthLatticeGlobal
+Auditing Dynamics.SixthLatticeConditional
+Auditing Dynamics.SixthLatticeOriginal
+Auditing Dynamics.SixthLatticeDirect
+Auditing Dynamics.SixthLatticeProjected
+Auditing Dynamics.SixthLatticePure
+Auditing Dynamics.SixthLatticeDistal
+Auditing Dynamics.SixthLatticeResidual
+Auditing Dynamics.SixthLatticeSquare
+Auditing Dynamics.SixthLatticeAtBase
+Auditing Dynamics.SixthSignalRich
+Auditing Dynamics.SixthLatticeNames
+Auditing Dynamics.SixthLatticeWitness
+Auditing Dynamics.PlusChoose
+Auditing Dynamics.PlusReturn
+Auditing Dynamics.SevenBase
+Auditing Dynamics.SevenSyncEligible
+Auditing Dynamics.SevenSyncWitness
+Auditing Dynamics.SevenSyncLocal
+Auditing Dynamics.SevenSyncClosed
+Auditing Dynamics.SevenSyncGroup
+Auditing Dynamics.SevenCommon
+Auditing Dynamics.SevenCommonActive
+Auditing Dynamics.SevenCommonEligible
+Auditing Dynamics.SevenSyncRow
+Auditing Dynamics.SevenLiftTarget
+Auditing Dynamics.SevenSyncBijection
+Auditing Dynamics.SevenLiftEdge
+Auditing Dynamics.SevenOpBound
+Auditing Dynamics.SevenOpColumns
+Auditing Dynamics.SevenOpCross
+Auditing Dynamics.SevenGrid
+Auditing Dynamics.SevenGridTarget
+Auditing Dynamics.SevenLiftGrid
+Auditing Dynamics.SevenLiftTriple
+Auditing Dynamics.SevenOpTransverse
+Auditing Dynamics.SevenGridBase
+Auditing Dynamics.SevenGridReverse
+Auditing Dynamics.SevenOpShifted
+Auditing Dynamics.SevenCondition
+Auditing Dynamics.SevenCommonPick
+Auditing Dynamics.SevenCommonBundle
+Auditing Dynamics.SevenCommonSetting
+Auditing Dynamics.SevenCommonEnumeration
+Auditing Dynamics.SevenPin
+Auditing Dynamics.SevenPinPositive
+Auditing Dynamics.SixthLatticePairing
+Auditing Dynamics.SixthLatticeMeas
+Auditing Dynamics.SixthLatticePinned
+Auditing Dynamics.SixthTransportFixed
+Auditing Dynamics.FifthSaturationPrefix
+Auditing Dynamics.FourthTower
+Auditing Dynamics.FourthLimit
+Auditing Dynamics.FourthLift
+Auditing Dynamics.FourthPath
+Auditing Dynamics.FourthSignal
+Auditing Dynamics.FourthSpan
+Auditing Dynamics.FourthCases
+Auditing Dynamics.ThirdCriterion
+Auditing Dynamics.FourthFinite
+Auditing Dynamics.FourthEndpoint
+Auditing Dynamics.SixthEndpoint
+Auditing Dynamics.SixthProjected
+Auditing Dynamics.SixthDiagonalBounded
+Auditing Dynamics.SixthDiagonalWeights
+Auditing Dynamics.SixthDiagonalNorm
+Auditing Dynamics.SixthDiagonalCriterion
+Auditing Dynamics.SixthFlagships
+Auditing Dynamics.SixthShift
+Auditing Dynamics.SixthFiniteNarrow
+Auditing Dynamics.SixthShiftTests
+Auditing Dynamics.SixthExclude
+Auditing Dynamics.SixthCriterion
+Auditing Dynamics.SevenPinLaw
+Auditing Dynamics.SevenPinAction
+Auditing Dynamics.SevenProfileMass
+Auditing Dynamics.SevenPartners
+Auditing Dynamics.SevenCouple
+Auditing Dynamics.SevenSyncJoint
+Auditing Dynamics.SevenCoupledAction
+Auditing Dynamics.SevenOrbitMotion
+Auditing Dynamics.SevenOrbitSelector
+Auditing Dynamics.SevenRealized
+Auditing Dynamics.SevenUnitary
+Auditing Dynamics.SevenFromShifted
+Auditing Dynamics.SevenSyncFactor
+Auditing Dynamics.SevenFromGrid
+Auditing Dynamics.SevenSyncCode
+Auditing Dynamics.SevenProfile
+Auditing Dynamics.SevenTwo
+Auditing Dynamics.SevenSwap
+Auditing Dynamics.SevenOrbit
+Auditing Dynamics.SevenOrbitLevel
+Auditing Dynamics.SevenOrbitFibre
+Auditing Dynamics.SevenOrbitExact
+Auditing Dynamics.SevenOrbitBottom
+Auditing Dynamics.PlusWitness
+Auditing Dynamics.SevenPinArrow
+Auditing Dynamics.SevenOrbitAction
+Auditing Dynamics.SevenOrbitWitness
+Auditing Dynamics.SevenLift
+Auditing Dynamics.SevenLiftGlobal
+Auditing Dynamics.SevenPair
+Auditing Dynamics.SevenPairBase
+Auditing Dynamics.SevenActual
+Auditing Dynamics.SevenOrbitActual
+Auditing Dynamics.SevenOrbitTimed
+Auditing Dynamics.SevenOrbitLabels
+Auditing Dynamics.SevenOrbitLaw
+Auditing Dynamics.SevenSyncPush
+Auditing Dynamics.SevenSyncTime
+Auditing Dynamics.SevenLiftEquiv
+Auditing Dynamics.SevenSyncStep
+Auditing Dynamics.SevenPartition
+Auditing Dynamics.SevenChoose
+Auditing Dynamics.SevenSelect
+Auditing Dynamics.SevenAtlas
+Auditing Dynamics.SevenTerm
+Auditing Dynamics.SevenOrbitFinish
+Auditing Dynamics.SevenCommonTransport
+Auditing Dynamics.SevenPinActual
+Auditing Dynamics.SevenCommonActual
+Auditing Dynamics.SevenCommonPowers
+Auditing Dynamics.SevenOrbitTravel
+Auditing Dynamics.SevenCommonDone
+Auditing Dynamics.SixthPacked
+Auditing Dynamics.SixthPackedRelation
+Auditing Dynamics.SixthUnified
+Auditing Dynamics.SixthCommon
+Auditing Dynamics.SixthFinal
+Auditing Dynamics.PlusFinal
+Auditing Dynamics.SevenEndpoint
+Auditing Dynamics.SevenCommonApply
+Auditing Dynamics.SevenAssembly
+Auditing Dynamics.SevenGridMarginal
+Auditing Dynamics.SevenGridCells
+Auditing Dynamics.SevenGridLaw
+Auditing Dynamics.SevenLiftTripleMP
+Auditing Dynamics.SevenLiftColumn
+Auditing Dynamics.SevenGridActual
+Auditing Dynamics.SevenFinal
+Auditing Dynamics.EightSeq
+Auditing Dynamics.EightSeqStandard
+Auditing Dynamics.EightPhases
+Auditing Dynamics.EightAE
+Auditing Dynamics.EightFamiliesWeights
+Auditing Dynamics.EightFamiliesErgodic
+Auditing Dynamics.EightEigenDef
+Auditing Dynamics.EightEigenOrbit
+Auditing Dynamics.EightEigenProject
+Auditing Dynamics.EightEigenDominated
+Auditing Dynamics.EightEigenLimit
+Auditing Dynamics.EightEigenNecessary
+Auditing Dynamics.EightSeqLp
+Auditing Dynamics.EightSeqClasses
+Auditing Dynamics.EightProblems
+Auditing Dynamics.EightAEQuestions
+Auditing Dynamics.EightKuca
+Auditing Dynamics.EightAEProject
+Auditing Dynamics.EightAEEquidistribution
+Auditing Dynamics.EightAffineAction
+Auditing Dynamics.EightAffineStatement
+Auditing Dynamics.EightAffineNecessity
+Auditing Dynamics.EightAffineCharacters
+Auditing Dynamics.EightAffineTranslate
+Auditing Dynamics.EightAffinePoints
+Auditing Dynamics.EightAffineProjection
+Auditing Dynamics.EightAffineBessel
+Auditing Dynamics.EightAffineBound
+Auditing Dynamics.EightAffineWeak
+Auditing Dynamics.EightAffineWeighted
+Auditing Dynamics.EightDual
+Auditing Dynamics.EightWeakMixing
+Auditing Dynamics.EightDualModel
+Auditing Dynamics.EightDualSums
+Auditing Dynamics.EightAffineExtend
+Auditing Dynamics.EightAffineEnd
+Auditing Dynamics.EightCartesianBasic
+Auditing Dynamics.EightSeqCorrelation
+Auditing Dynamics.EightSeqReduction
+Auditing Dynamics.NextFixed
+Auditing Dynamics.EightCartesianSlot
+Auditing Dynamics.EightCartesianReduction
+Auditing Dynamics.EightCartesianCorrelation
+Auditing Dynamics.EightCartesianDense
+Auditing Dynamics.EightDifferenceEnergy
+Auditing Dynamics.EightDifferenceOp
+Auditing Dynamics.EightDifferenceStrong
+Auditing Dynamics.EightCartesianLimits
+Auditing Dynamics.EightCartesianNecessary
+Auditing Dynamics.EightCartesianOperator
+Auditing Dynamics.EightCartesianSpectrum
+Auditing Dynamics.EightDifferenceLaw
+Auditing Dynamics.EightCartesianVariance
+Auditing Dynamics.EightCellsJoin
+Auditing Dynamics.EightCellsKernel
+Auditing Dynamics.EightCellsReturn
+Auditing Dynamics.EightFamiliesResidues
+Auditing Dynamics.JRotationKuca
+Auditing Dynamics.JKucaAdditional
+Auditing Dynamics.EightFamiliesStatements
+Auditing Dynamics.EightFamiliesApplications
+Auditing Dynamics.EightFamiliesCycles
+Auditing Dynamics.EightFamiliesPowers
+Auditing Dynamics.EightSeqSquarePair
+Auditing Dynamics.EightSeqSquareWeighted
+Auditing Dynamics.EightIndividual
+Auditing Dynamics.EightFamiliesRepeated
+Auditing Dynamics.EightFamiliesPowerComponents
+Auditing Dynamics.EightCellsPowers
+Auditing Dynamics.EightDotAlg
+Auditing Dynamics.EightDotAlgTriple
+Auditing Dynamics.EightDotAlgEscape
+Auditing Dynamics.EightDotAlgPhase
+Auditing Dynamics.EightDualTests
+Auditing Dynamics.EightMixBounds
+Auditing Dynamics.EightMixDensity
+Auditing Dynamics.EightDualEnd
+Auditing Dynamics.EightDotAlgExample
+Auditing Dynamics.EightDualAC
+Auditing Dynamics.EightWeakBlocks
+Auditing Dynamics.EightWeakTests
+Auditing Dynamics.EightWeakStrong
+Auditing Dynamics.EightWeakHilbert
+Auditing Dynamics.EightWeakSigned
+Auditing Dynamics.EightWeakLimits
+Auditing Dynamics.EightWeakResult
+Auditing Dynamics.EightCounterexample
+Auditing Dynamics.EightDifferenceAC
+Auditing Dynamics.EightDifferenceTest
+Auditing Dynamics.EightDifferenceEnd
+Auditing Dynamics.EightDualProfinite
+Auditing Dynamics.EightFamiliesPreserve
+Auditing Dynamics.EightFamiliesOuter
+Auditing Dynamics.EightFamiliesJoint
+Auditing Dynamics.EightFixed
+Auditing Dynamics.EightGraph
+Auditing Dynamics.EightSeqBohr
+Auditing Dynamics.EightSeqJensen
+Auditing Dynamics.EightSeqRestricted
+Auditing Dynamics.EightSeqReturn
+Auditing Dynamics.EightSeqRecurrence
+Auditing Dynamics.EightSeqSquareError
+Auditing Dynamics.EightSeqSquareLaws
+Auditing Dynamics.FifthAlternate
+Auditing Dynamics.FifthAlternateSpectra
+Auditing Dynamics.FifthAlternateProduct
+Auditing Dynamics.FifthAlternateCriterion
+Auditing Dynamics.FifthEndpoint
+Auditing Dynamics.FifthMeanCube
+Auditing Dynamics.FifthMeanLaws
+Auditing Dynamics.FifthMeanFaces
+Auditing Dynamics.NextFiltration
+Auditing Dynamics.NextLevels
+Auditing Dynamics.RotDistSystems
+Auditing Dynamics.SixthTransportEnd
+Auditing Dynamics.SixthTransportSquare
+Auditing Dynamics.SixthUngroupCouple
+Auditing Dynamics.ThirdCompact
+Auditing Mixed.BlocksCore
+DECL|Mixed.BlocksCore|Mixed.invertible_test
+DECL|Mixed.BlocksCore|Dynamics.JointRotation.Sequences.rows.eq_1
+Auditing Mixed.Mean
+DECL|Mixed.Mean|Mixed.meanL1
+DECL|Mixed.Mean|Mixed.invariant_version
+DECL|Mixed.Mean|Mixed.condExp_fixed
+Auditing Mixed.Stationary
+DECL|Mixed.Stationary|Mixed.Bilateral.back_continuous
+DECL|Mixed.Stationary|Mixed.stationary
+DECL|Mixed.Stationary|Mixed.Bilateral.past.eq_1
+DECL|Mixed.Stationary|Mixed.Bilateral.invariant
+DECL|Mixed.Stationary|Mixed.Bilateral.step_continuous
+DECL|Mixed.Stationary|Mixed.Bilateral.future
+DECL|Mixed.Stationary|Mixed.Bilateral.past_limit
+DECL|Mixed.Stationary|Mixed.Bilateral.past_meas
+DECL|Mixed.Stationary|Mixed.Bilateral.step_pow
+Auditing Mixed.Blocks
+DECL|Mixed.Blocks|Mixed.block
+Auditing Mixed.Defs
+Auditing Mixed.Gibbs
+DECL|Mixed.Gibbs|Mixed.gibbs
+DECL|Mixed.Gibbs|Mixed.mass.eq_1
+DECL|Mixed.Gibbs|Mixed.bit.eq_1
+Auditing Mixed.Sliding
+DECL|Mixed.Sliding|Mixed.slide
+Auditing Mixed.Rate
+DECL|Mixed.Rate|Mixed.rate
+Auditing Mixed.Word
+DECL|Mixed.Word|Mixed.sum_mass
+DECL|Mixed.Word|Mixed.word.eq_1
+DECL|Mixed.Word|Mixed.mass_comp
+DECL|Mixed.Word|Mixed.measWord
+Auditing Mixed.Core
+DECL|Mixed.Core|Mixed.entropy.eq_1
+DECL|Mixed.Core|Mixed.centered
+Auditing Mixed.Entropy
+DECL|Mixed.Entropy|Mixed.KSZero.binary
+DECL|Mixed.Entropy|Mixed.partition_word_fiber
+Auditing Mixed.MeanFinish
+DECL|Mixed.MeanFinish|Mixed.indFinal
+Auditing Mixed.Extend
+DECL|Mixed.Extend|Mixed.Extend.errInt
+DECL|Mixed.Extend|Mixed.Extend.Good.eq_1
+DECL|Mixed.Extend|Mixed.Extend.Good.add
+DECL|Mixed.Extend|Mixed.Extend.cost.eq_1
+DECL|Mixed.Extend|Mixed.Extend.Test.bound
+DECL|Mixed.Extend|Mixed.Extend.Good.smul
+DECL|Mixed.Extend|Mixed.Extend.targetInt
+DECL|Mixed.Extend|Mixed.Extend.target.eq_1
+DECL|Mixed.Extend|Mixed.Extend.complex_limit
+DECL|Mixed.Extend|Mixed.Extend.ind.eq_1
+DECL|Mixed.Extend|Mixed.Extend.cost_le
+DECL|Mixed.Extend|Mixed.Extend.simple_limit
+DECL|Mixed.Extend|Mixed.Extend.cost_add
+DECL|Mixed.Extend|Mixed.Extend.Test.ceBound
+DECL|Mixed.Extend|Mixed.Extend.avg.eq_1
+DECL|Mixed.Extend|Mixed.Extend.Good.swap
+DECL|Mixed.Extend|Mixed.Extend.ind_limit
+DECL|Mixed.Extend|Mixed.Extend.Test.int
+DECL|Mixed.Extend|Mixed.Extend.avgInt
+DECL|Mixed.Extend|Mixed.Extend.Test.pos
+DECL|Mixed.Extend|Mixed.Extend.dense_limit
+DECL|Mixed.Extend|Mixed.Extend.err.eq_1
+Auditing Mixed.ExtendLp
+DECL|Mixed.ExtendLp|Mixed.Extend.target_mem
+DECL|Mixed.ExtendLp|Mixed.Extend.Good.mean_square
+DECL|Mixed.ExtendLp|Mixed.Extend.avg_bound
+DECL|Mixed.ExtendLp|Mixed.Extend.target_bound
+DECL|Mixed.ExtendLp|Mixed.extend
+DECL|Mixed.ExtendLp|Mixed.Extend.avg_mem
+DECL|Mixed.ExtendLp|Mixed.Extend.of_class
+Auditing Mixed.Norm
+DECL|Mixed.Norm|Mixed.normLimit
+Auditing Mixed.Numerical
+DECL|Mixed.Numerical|Mixed.FMK41.shifts
+Auditing Mixed.RecBound
+DECL|Mixed.RecBound|Mixed.Recurrence.proj_integrable
+DECL|Mixed.RecBound|Mixed.Recurrence.cond_product_lower
+Auditing Mixed.Rec
+DECL|Mixed.Rec|Mixed.recurrence
+Auditing Mixed.Unrounded
+DECL|Mixed.Unrounded|Mixed.RealShifts.all_phases
+DECL|Mixed.Unrounded|Mixed.RealShifts.shifts
+Auditing Mixed.Conjecture
+DECL|Mixed.Conjecture|Mixed.indicators
+DECL|Mixed.Conjecture|Mixed.conjecture_1_7
+DECL|Mixed.Conjecture|Mixed.mixed_averages
+DECL|Mixed.Conjecture|Mixed.of_real_shifts
+DECL|Mixed.Conjecture|Mixed.fmk_two_maps
+Auditing Mixed.Raw
+DECL|Mixed.Raw|Mixed.FMK14.realShifts
+Auditing Mixed.Alternative
+DECL|Mixed.Alternative|Mixed.conjecture_1_7_of_real
+Auditing Mixed.Invariant
+DECL|Mixed.Invariant|Mixed.invariant_representative
+DECL|Mixed.Invariant|Mixed.setIntegral_invariants
+DECL|Mixed.Invariant|Mixed.condExp_aeInvariants
+New theorem entries in Mixed modules: 128.
+PASS. Theorem declarations checked: 6345. Modules checked: 733. Axioms: #[Quot.sound, propext, Classical.choice]
+'Mixed.mixed_averages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.conjecture_1_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.fmk_two_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.of_real_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.conjecture_1_7_of_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.condExp_aeInvariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.indicators' depends on axioms: [propext, Classical.choice, Quot.sound]

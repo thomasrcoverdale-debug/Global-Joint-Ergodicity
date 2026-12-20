@@ -1,0 +1,81 @@
+def Mixed.FMK41 : Prop :=
+∀ (c : ℝ),
+  0 < c →
+    c < 1 / 2 →
+      ∀ (m : ℕ) (a : Fin m → ℕ),
+        Function.Injective a →
+          ∀ (t : Fin m → ℝ),
+            (∃ i, ∀ (k : ℤ), t i ≠ ↑k) →
+              Tendsto
+                (fun N =>
+                  (∑ n ∈ range N,
+                      Complex.exp (↑(∑ i, ↑(Mixed.superTime c (n + 1 + a i)) * t i) * (2 * ↑Real.pi * Complex.I))) /
+                    ↑N)
+                atTop (𝓝 0)
+def Mixed.FMK14 : Prop :=
+∀ (c : ℝ),
+  0 < c →
+    c < 1 / 2 →
+      ∀ (m : ℕ) (a : Fin m → ℕ),
+        Function.Injective a →
+          ∀ (t : Fin m → ℝ),
+            t ≠ 0 →
+              Tendsto
+                (fun N =>
+                  (∑ n ∈ range N,
+                      Complex.exp
+                        (↑(∑ i, t i * ↑(n + 1 + a i) ^ Real.log ↑(n + 1 + a i) ^ c) * (2 * ↑Real.pi * Complex.I))) /
+                    ↑N)
+                atTop (𝓝 0)
+def Mixed.ShiftCancellation : (ℕ → ℕ) → Prop :=
+fun d => ∀ (m : ℕ), Dynamics.JointRotation.Sequences.AllPhases fun j n => ↑(d (n + ↑j))
+def Dynamics.JointRotation.Sequences.AllPhases : {ι : Type} → [inst : Fintype ι] → (ι → ℕ → ℤ) → Prop :=
+fun {ι} [Fintype ι] a =>
+  ∀ (t : ι → ℝ),
+    (∀ (i : ι), t i ∈ Set.Ico 0 1) →
+      t ≠ 0 →
+        Tendsto (fun N => (∑ n ∈ range N, Complex.exp (↑(∑ i, ↑(a i (n + 1)) * t i) * (2 * ↑Real.pi * Complex.I))) / ↑N)
+          atTop (𝓝 0)
+def Mixed.KSZero : {X : Type} → [inst : MeasurableSpace X] → Measure X → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] μ T =>
+  ∀ (α : Type) [inst_1 : Fintype α] (f : X → α),
+    (∀ (a : α), MeasurableSet {x | f x = a}) → Tendsto (fun m => Mixed.partitionEntropy μ T f m / ↑m) atTop (𝓝 0)
+def Mixed.partitionEntropy : {X : Type} →
+  [inst : MeasurableSpace X] → Measure X → (X → X) → {α : Type} → [inst : Fintype α] → (X → α) → ℕ → ℝ :=
+fun {X} [MeasurableSpace X] μ T {α} [Fintype α] f m =>
+  ∑ b,
+    let q := μ.real {x | (fun j => f (T^[↑j] x)) = b};
+    -q * Real.log q
+def Mixed.superTime : ℝ → ℕ → ℕ :=
+fun c n => ⌊↑n ^ Real.log ↑n ^ c⌋₊
+def Mixed.L2Limit : {X : Type} →
+  [inst : MeasurableSpace X] → (μ : Measure X) → (X → X) → (X → X) → (ℕ → ℕ) → ↥(Lp ℂ ⊤ μ) → ↥(Lp ℂ ⊤ μ) → Prop :=
+fun {X} [MeasurableSpace X] μ T S d f g =>
+  let F := fun N x => (∑ n ∈ range N, ↑↑f (T^[n + 1] x) * ↑↑g (S^[d (n + 1)] x)) / ↑N;
+  let P := fun x => μ[↑↑f|invariants T] x * μ[↑↑g|invariants S] x;
+  (∀ (N : ℕ), MemLp (F N) 2 μ) ∧ MemLp P 2 μ ∧ Tendsto (fun N => eLpNorm (fun x => F N x - P x) 2 μ) atTop (𝓝 0)
+def Mixed.Cubic : {X : Type} → [inst : MeasurableSpace X] → Measure X → (X → X) → (X → X) → (ℕ → ℕ) → Prop :=
+fun {X} [MeasurableSpace X] μ T S d =>
+  ∀ (A : Set X),
+    MeasurableSet A →
+      ∃ L,
+        μ.real A ^ 3 ≤ L ∧
+          Tendsto (fun N => (∑ n ∈ range N, μ.real (A ∩ T^[n + 1] ⁻¹' A ∩ S^[d (n + 1)] ⁻¹' A)) / ↑N) atTop (𝓝 L)
+Mixed.mixed_averages {X : Type} [MeasurableSpace X] {μ : Measure X} [IsProbabilityMeasure μ] {T S : X → X} {d : ℕ → ℕ}
+  (ht : MeasurePreserving T μ μ) (hs : MeasurePreserving S μ μ) (hz : Mixed.KSZero μ T)
+  (hd : Mixed.ShiftCancellation d) : (∀ (f g : ↥(Lp ℂ ⊤ μ)), Mixed.L2Limit μ T S d f g) ∧ Mixed.Cubic μ T S d
+Mixed.fmk_two_maps {X : Type} [MeasurableSpace X] {μ : Measure X} [IsProbabilityMeasure μ] {T S : X → X}
+  (analytic : Mixed.FMK41) {c : ℝ} (hc : 0 < c) (hc' : c < 1 / 2) (ht : MeasurePreserving T μ μ)
+  (hs : MeasurePreserving S μ μ) (hz : Mixed.KSZero μ T) :
+  (∀ (f g : ↥(Lp ℂ ⊤ μ)), Mixed.L2Limit μ T S (Mixed.superTime c) f g) ∧ Mixed.Cubic μ T S (Mixed.superTime c)
+Mixed.conjecture_1_7 {X : Type} [MeasurableSpace X] {μ : Measure X} [IsProbabilityMeasure μ] {T S : X → X}
+  (analytic : Mixed.FMK41) {c : ℝ} (hc : 0 < c) (hc' : c < 1 / 2) (ht : MeasurePreserving T μ μ)
+  (hs : MeasurePreserving S μ μ) (hz : Mixed.KSZero μ T) :
+  (∀ (f g : ↥(Lp ℂ ⊤ μ)), Mixed.L2Limit μ T S (Mixed.superTime c) f g) ∧ Mixed.Cubic μ T T (Mixed.superTime c)
+Mixed.conjecture_1_7_of_real {X : Type} [MeasurableSpace X] {μ : Measure X} [IsProbabilityMeasure μ] {T S : X → X}
+  (analytic : Mixed.FMK14) {c : ℝ} (hc : 0 < c) (hc' : c < 1 / 2) (ht : MeasurePreserving T μ μ)
+  (hs : MeasurePreserving S μ μ) (hz : Mixed.KSZero μ T) :
+  (∀ (f g : ↥(Lp ℂ ⊤ μ)), Mixed.L2Limit μ T S (Mixed.superTime c) f g) ∧ Mixed.Cubic μ T T (Mixed.superTime c)
+Mixed.condExp_aeInvariants {X : Type} [MeasurableSpace X] {μ : Measure X} {T : X → X} [IsFiniteMeasure μ] {f : X → ℂ}
+  (ht : MeasurePreserving T μ μ) (hf : Integrable f μ) : μ[f|invariants T] =ᶠ[ae μ] μ[f|Mixed.aeInvariants μ T]
+PASS. Reader checks

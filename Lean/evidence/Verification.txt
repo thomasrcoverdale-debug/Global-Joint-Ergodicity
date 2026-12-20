@@ -1,0 +1,42 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS. Matched 711 v8 sources and 711 v8 objects.
+Starting with only pinned v8 objects.
+Checked Mixed/Defs.lean
+Checked Mixed/BlocksCore.lean
+Checked Mixed/Mean.lean
+Checked Mixed/Numerical.lean
+Checked Mixed/Entropy.lean
+Checked Mixed/Stationary.lean
+Checked Mixed/RecBound.lean
+Checked Mixed/Sliding.lean
+Checked Mixed/Gibbs.lean
+Checked Mixed/Extend.lean
+Checked Mixed/Word.lean
+Checked Mixed/Invariant.lean
+Checked Mixed/MeanFinish.lean
+Checked Mixed/Unrounded.lean
+Checked Mixed/Blocks.lean
+Checked Mixed/Rate.lean
+Checked Mixed/Raw.lean
+Checked Mixed/ExtendLp.lean
+Checked Mixed/Rec.lean
+Checked Mixed/Norm.lean
+Checked Mixed/Core.lean
+Checked Mixed/Conjecture.lean
+Checked Mixed/Alternative.lean
+Checked Mixed.lean
+PASS. Reader checks
+New theorem entries in Mixed modules: 128.
+PASS. Theorem declarations checked: 6345. Modules checked: 733. Axioms: #[Quot.sound, propext, Classical.choice]
+'Mixed.mixed_averages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.conjecture_1_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.fmk_two_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.of_real_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.conjecture_1_7_of_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.condExp_aeInvariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.indicators' depends on axioms: [propext, Classical.choice, Quot.sound]
+Read 5097 modules, 4362 external.
+Excluded 3134 non-theorem declarations marked unsafe or partial by Lean.
+Replaying 8939 distinct constants from 733 modules.
+PASS. Kernel replay accepted 8939 distinct project constants.
+PASS. All checks finished.
